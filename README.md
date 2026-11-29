@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/vipul016">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Full-stack+developer;Exploring+LLMs,+RAG+and+AI+agents;Always+learning+something+new" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Exploring+LLMs,+RAG+and+AI+agents;Always+learning+something+new" alt="Typing intro" />
   </a>
 </p>
 
