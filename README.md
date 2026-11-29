@@ -1,9 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vipul%20Waskel&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20%40%20NIT%20Trichy&descAlignY=58&descSize=20" width="100%" />
-
 <p align="center">
   <a href="https://github.com/vipul016">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Full-stack+developer;I+build+real-time+apps+and+AI+tools;Always+learning+something+new" alt="Typing intro" />
   </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vipul-waskel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/__Red/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:vipulwaskel.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -12,17 +16,17 @@
 </p>
 
 <p align="center">
-  📍 Tiruchirappalli, India &nbsp;·&nbsp; 🕒 My local time: <!--TIME-->12:06 PM IST<!--/TIME-->
+  📍 Tiruchirappalli, India
 </p>
 
 ---
 
-### 👨‍💻 About me
+### About me
 
-- 🎓 Final-year **MCA** student at **NIT Trichy**
-- 💻 I enjoy building full-stack apps, real-time systems and AI-powered tools
-- 🌱 Currently exploring LLMs, RAG and backend system design
-- 🤝 Open to internships, full-time roles and interesting collaborations
+- Final-year **MCA** student at **NIT Trichy**
+- I enjoy building full-stack apps, real-time systems and AI-powered tools
+- Currently exploring LLMs, RAG and backend system design
+- Open to internships, full-time roles and interesting collaborations
 
 ### 🛠️ Tech stack
 
@@ -44,15 +48,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=vipul016&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-### 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake.svg" />
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
