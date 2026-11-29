@@ -1,41 +1,58 @@
-<h1 align="center">Hi, I'm Vipul 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vipul%20Waskel&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20%40%20NIT%20Trichy&descAlignY=58&descSize=20" width="100%" />
 
 <p align="center">
-  Full-stack developer who likes building real-time systems, backends, and AI tools that are actually useful.
+  <a href="https://github.com/vipul016">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Full-stack+developer;I+build+real-time+apps+and+AI+tools;Always+learning+something+new" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vipul016&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/vipul016?tab=followers"><img src="https://img.shields.io/github/followers/vipul016?label=Followers&style=flat&color=0e75b6" alt="Followers" /></a>
+</p>
+
+<p align="center">
+  📍 Tiruchirappalli, India &nbsp;·&nbsp; 🕒 My local time: <!--TIME-->12:06 PM IST<!--/TIME-->
 </p>
 
 ---
 
-### 🚀 Featured projects
+### 👨‍💻 About me
 
-| Project | What it is | Stack |
-|---|---|---|
-| ♟️ **[Multiplayer Chess](https://github.com/vipul016/Chess-Server)** · [live demo](https://chess-client-phi.vercel.app) | Real-time chess with matchmaking, bots, spectators, Elo ratings and Stockfish game analysis | TypeScript, Node.js, WebSockets, PostgreSQL, Docker |
-| 🧠 **[Vault2Anki](https://github.com/vipul016/Vault2Anki)** | Turns Obsidian notes into human-reviewed Anki flashcards, with Q&A answered from your own notes (RAG) | Python, FastAPI, pgvector, Gemini, React |
-| 📇 **[RecallDeck](https://github.com/vipul016/recalldeck)** | Spaced-repetition flashcard app that runs on the web and as an Android app | JavaScript, Capacitor |
+- 🎓 Final-year **MCA** student at **NIT Trichy**
+- 💻 I enjoy building full-stack apps, real-time systems and AI-powered tools
+- 🌱 Currently exploring LLMs, RAG and backend system design
+- 🤝 Open to internships, full-time roles and interesting collaborations
 
-### 🛠️ Tech I work with
+### 🛠️ Tech stack
 
-**Languages**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,html,css&perline=7" alt="Languages" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,django,tailwind&perline=6" alt="Frameworks" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,linux,vercel&perline=7" alt="Tools" />
+</p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+### 📊 GitHub stats
 
-**Frameworks and tools**
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vipul016&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipul016&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vipul016&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-### 📫 Reach me
+### 🐍 Contribution snake
 
-Open an issue on any of my repos, or connect with me here on GitHub.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/vipul016/vipul016/output/github-snake.svg" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
