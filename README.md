@@ -21,13 +21,6 @@
 
 ---
 
-### About me
-
-- Final-year **MCA** student at **NIT Trichy**
-- I enjoy building full-stack apps, real-time systems and AI-powered tools
-- Currently exploring LLMs, retrieval-augmented generation (RAG) and agentic AI systems
-- Open to internships, full-time roles and interesting collaborations
-
 ### 🛠️ Tech stack
 
 <p align="center">
