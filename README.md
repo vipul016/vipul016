@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/vipul016">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Full-stack+developer;Always+learning+something+new" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+MCA+student+at+NIT+Trichy;Full-stack+developer;Exploring+LLMs,+RAG+and+AI+agents;Always+learning+something+new" alt="Typing intro" />
   </a>
 </p>
 
@@ -25,7 +25,7 @@
 
 - Final-year **MCA** student at **NIT Trichy**
 - I enjoy building full-stack apps, real-time systems and AI-powered tools
-- Currently exploring LLMs, RAG and backend system design
+- Currently exploring LLMs, retrieval-augmented generation (RAG) and agentic AI systems
 - Open to internships, full-time roles and interesting collaborations
 
 ### 🛠️ Tech stack
